@@ -1,0 +1,104 @@
+[
+    {
+        "id": 1,
+        "title": "The Art of Electronics",
+        "author": "Paul Horowitz and Winfield Hill",
+        "genre": "Engineering"
+    },
+    {
+        "id": 2,
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "genre": "Computer Science"
+    },
+    {
+        "id": 3,
+        "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+        "author": "Robert C. Martin",
+        "genre": "Computer Science"
+    },
+    {
+        "id": 4,
+        "title": "Design of Machinery",
+        "author": "Robert L. Norton",
+        "genre": "Engineering"
+    },
+    {
+        "id": 5,
+        "title": "Fluid Mechanics",
+        "author": "Frank M. White",
+        "genre": "Engineering"
+    },
+    {
+        "id": 6,
+        "title": "Fundamentals of Thermodynamics",
+        "author": "Claus Borgnakke",
+        "genre": "Engineering"
+    },
+    {
+        "id": 7,
+        "title": "Signals and Systems",
+        "author": "Alan V. Oppenheim",
+        "genre": "Engineering"
+    },
+    {
+        "id": 8,
+        "title": "Computer Networks",
+        "author": "Andrew S. Tanenbaum",
+        "genre": "Computer Science"
+    },
+    {
+        "id": 9,
+        "title": "The Hitchhiker's Guide to the Galaxy",
+        "author": "Douglas Adams",
+        "genre": "Fiction"
+    },
+    {
+        "id": 10,
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "genre": "History"
+    },
+    {
+        "id": 11,
+        "title": "The Lord of the Rings",
+        "author": "J.R.R. Tolkien",
+        "genre": "Fantasy"
+    },
+    {
+        "id": 12,
+        "title": "1984",
+        "author": "George Orwell",
+        "genre": "Fiction"
+    },
+    {
+        "id": 13,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "genre": "Fiction"
+    },
+    {
+        "id": 14,
+        "title": "The Martian",
+        "author": "Andy Weir",
+        "genre": "Science Fiction"
+    },
+    {
+        "id": 15,
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "genre": "Science Fiction"
+    },
+    {
+        "id": 16,
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "genre": "Fiction"
+    },
+    {
+        "id": 17,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "genre": "Fiction"
+    }
+]
